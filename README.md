@@ -269,7 +269,7 @@ Contributions are welcome! Please follow these steps:
 ## 📧 Contact
 
 **Syed Hassan Raza**
-- GitHub: [@naqiiii](https://github.com/yourusername)
+- GitHub: [@Hassan](https://github.com/naqiiii)
 - Email: hassanraza01052@gmail.com 
 - LinkedIn: https://www.linkedin.com/in/syed-hassan-raza1052/
 
